@@ -659,6 +659,7 @@ Daily Challenges
 | ------- |
 | [0012-integer-to-roman](https://github.com/Md-Salih/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/Md-Salih/LeetCode-Solutions/tree/main/0048-rotate-image/) | Medium |
+| [0319-bulb-switcher](https://github.com/Md-Salih/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/Md-Salih/LeetCode-Solutions/tree/main/0396-rotate-function/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Md-Salih/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Md-Salih/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1164,4 +1165,8 @@ Daily Challenges
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Md-Salih/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Md-Salih/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
